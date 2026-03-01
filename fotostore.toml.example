@@ -1,0 +1,5 @@
+db = "catalog.sqlite"
+store_root = "store"
+ingest_mode = "copy"
+preview_root = "cache/previews"
+preview_size = 512
